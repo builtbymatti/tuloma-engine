@@ -9,7 +9,7 @@ Every word, picture and voice comes from the app itself. The engine reads the co
 On the machine Hermes runs on (a Linux VPS or a Mac):
 
 ```bash
-git clone <this repo's URL> ~/tuloma-engine
+git clone https://github.com/builtbymatti/tuloma-engine ~/tuloma-engine
 cd ~/tuloma-engine
 ./setup.sh --yes
 ```
@@ -33,7 +33,7 @@ Run it again any time: it keeps what's set and fixes what isn't. Afterwards, **r
 
 Send Hermes this:
 
-> Clone <this repo's URL> into ~/tuloma-engine and run `./setup.sh --yes` there with your terminal tool. Show me the last 25 lines of its output. Then I'll run /reload mcp.
+> Clone https://github.com/builtbymatti/tuloma-engine into ~/tuloma-engine and run `./setup.sh --yes` there with your terminal tool. Show me the last 25 lines of its output. Then I'll run /reload mcp.
 
 Hermes' terminal has to run on the host (the `local` backend), not in a sandbox container, so the engine ends up next to Hermes. The Blotato key comes from Hermes' own `~/.hermes/.env`. Then say to Hermes: *"Make a reference deck, German for Swedish-speaking families, bedtime words, and show me."* Answer *"post it tonight"* and it's scheduled.
 
