@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Starts the engine as an MCP server over stdio. Hermes runs this when the
+# machine has no service manager (setup.sh decides). Nothing else may write
+# to stdout: it belongs to the MCP protocol.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+NODE="node"
+[[ -x .runtime/node/bin/node ]] && NODE=".runtime/node/bin/node"
+exec "$NODE" --env-file-if-exists=.env --import tsx src/stdio.mts

@@ -1,0 +1,28 @@
+{
+  "name": "tuloma-engine",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "engine": "node --env-file-if-exists=.env --import tsx src/cli.ts",
+    "mcp": "node --env-file-if-exists=.env --import tsx src/stdio.mts",
+    "install-browser": "node --env-file-if-exists=.env node_modules/playwright/cli.js install chromium"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^13.0.3",
+    "fflate": "^0.8.3",
+    "ffmpeg-static": "^5.3.0",
+    "pinyin-pro": "^3.29.5",
+    "playwright": "1.64.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.5",
+    "tsx": "^4.23.15",
+    "typescript": "5.9"
+  }
+}
